@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="mk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ПВК Локомотива Скопје</title>
+<meta name="description" content="Пливачки и ватерполо клуб Локомотива Скопје: екипи, тренери, успеси и контакт.">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#top">ПВК Локомотива</a><a href="#klub">За клубот</a><a href="#ekipi">Програми</a><a href="#igraci">Играчи</a><a href="#treneri">Тренери</a><a href="#trofei">Трофеи</a><a href="#uspesi">Успеси</a><a href="#zimsko">Зимско првенство</a><a href="#kontakt">Контакт</a></nav>
+<header class="hero" id="top">
+<h1>Тим. Срце. Борба.</h1>
+<p>Пливачки и ватерполо клуб Локомотива Скопје. Научи да пливаш, влези во тимот и играј ватерполо.</p>
+<a class="btn" href="tel:+38975286067">Јави се: 075 286 067</a>
+</header>
+<div class="rope" aria-hidden="true"></div>
+
+<section id="klub">
+<h2>За клубот</h2>
+<p>ПВК Локомотива е клуб од Скопје за пливање и ватерполо. Клубот организира меѓународни турнири за сите категории.</p>
+<div class="cups"><div>🏆<b>2</b><small>Први места</small></div><div>🥈<b>2</b><small>Втори места</small></div><div>🥉<b>1</b><small>Трети места</small></div></div>
+<p><small>Само настапите наведени подолу.</small></p>
+<div class="grid">
+<div class="box"><h3>Играчи</h3><p><a href="#igraci">Програми и екипи →</a></p></div>
+<div class="box"><h3>Натпревари</h3><p><a href="#rezultati">Резултати →</a></p></div>
+<div class="box"><h3>Успеси</h3><p><a href="#uspesi">Погледни каде сме биле и што сме освоиле →</a></p></div>
+<div class="box"><h3>Стручен штаб</h3><p>Боро Стефановски, тренер U12 и сениори: <a href="tel:+38975286067">075 286 067</a></p></div>
+</div>
+</section>
+
+<section id="ekipi">
+<h2>Програми</h2>
+<div class="grid">
+<div class="box"><h3>Школа за пливање</h3><p>Првите чекори во водата и учење на пливачките техники.</p></div>
+<div class="box"><h3>Пионери (до 14 години)</h3><p>Ватерполо тренинзи и настапи на турнири.</p></div>
+<div class="box"><h3>Термини за тренинг</h3><p>Понеделник – сабота, 20:00 – 21:00, на Олимпискиот базен.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Која позиција е за тебе?</h2>
+<p>Допри капа на теренот. Голот е горе.</p>
+<div class="field" id="field">
+<button style="left:50%;top:9%" aria-label="Голман" data-t="Голман: го брани голот и ја организира одбраната. Единствен смее да ја фати топката со две раце (во својот простор).">1</button>
+<button style="left:50%;top:32%" aria-label="Центар" data-t="Центар: игра пред противничкиот гол. Бара сила и добра позиција.">ЦН</button>
+<button style="left:15%;top:40%" aria-label="Лево крило" data-t="Крило: брзи пливачи, водат контранапади и напаѓаат од страна.">ЛК</button>
+<button style="left:85%;top:40%" aria-label="Десно крило" data-t="Крило: брзи пливачи, водат контранапади и напаѓаат од страна.">ДК</button>
+<button style="left:25%;top:70%" aria-label="Лев бек" data-t="Бек: асистира и шутира од далечина.">ЛБ</button>
+<button style="left:75%;top:70%" aria-label="Десен бек" data-t="Бек: асистира и шутира од далечина.">ДБ</button>
+<button style="left:50%;top:83%" aria-label="Плејмејкер" data-t="Плејмејкер: го води нападот и ја штити одбраната од контранапад.">ПМ</button>
+</div>
+<p class="box" id="info" aria-live="polite">Избери позиција.</p>
+</section>
+
+<section id="igraci">
+<h2>Играчи</h2>
+<div id="teams"><button aria-pressed="false">U12</button><button aria-pressed="false">U14</button><button aria-pressed="false">U16</button><button aria-pressed="false">U18</button><button aria-pressed="false">Сениори</button></div>
+<h3 id="team" aria-live="polite">Екипа U14</h3>
+<p id="coach"></p>
+<div class="grid people" id="roster"></div>
+<div class="box" id="stat" aria-live="polite" hidden></div>
+</section>
+
+<section id="treneri">
+<h2>Тренери</h2>
+<div class="grid people">
+<div class="box"><div class="face">БС</div><h3>Боро Стефановски</h3><p>Тренер U12 и сениори<br><a href="tel:+38975286067">075 286 067</a></p></div>
+<div class="box"><div class="face">СС</div><h3>Сашо Спировски</h3><p>Тренер U16 и U18</p></div>
+<div class="box"><div class="face">БГ</div><h3>Бојан Горгиевски</h3><p>Тренер U14</p></div>
+<div class="box"><div class="face">СФ</div><h3>Стефан Фарцаловски</h3><p>Тренер за голмани</p></div>
+</div>
+</section>
+
+<section id="trofei">
+<h2>Витрина со трофеи</h2>
+<div class="grid cab">
+<div class="box"><span>🏆</span><h3>1. место</h3><p>„Bane Boss“, Пожаревац 2024</p></div>
+<div class="box"><span>🥇</span><h3>1. место</h3><p>Меѓународен турнир, Скопје, околу 2014</p></div>
+<div class="box"><span>🥈</span><h3>2. место</h3><p>Државно првенство, пионери, Куманово 2025</p></div>
+<div class="box"><span>🥈</span><h3>2. место</h3><p>Развојна лига, сениори, Бела Црква 2026</p></div>
+<div class="box"><span>🥉</span><h3>3. место</h3><p>Развојна лига, деца родени 2011 и помлади, Бела Црква 2026</p></div>
+</div>
+</section>
+
+<section id="galerija">
+<h2>Галерија</h2>
+<div class="gal">
+<figure><img src="images/bela-crkva-ekipa.jpg" alt="Екипата на Локомотива со тренери после натпреварите во Бела Црква" loading="lazy"><figcaption>Бела Црква, Србија: финални натпревари во Регионалната развојна лига 2026.</figcaption></figure>
+<figure><img src="images/bela-crkva-seniori.jpg" alt="Сениорите на Локомотива со медали и пехар на заленото на езерото во Бела Црква" loading="lazy"><figcaption>Бела Црква, Србија: финални натпревари во Регионалната развојна лига 2026.</figcaption></figure>
+<figure><img src="images/korcula-u12.jpg" alt="Екипата на Локомотива до 12 години пред базенот на Цедевита куп во Корчула" loading="lazy"><figcaption>Цедевита куп, Корчула, Хрватска: настап на екипата до 12 години.</figcaption></figure>
+<figure><img src="images/bijela-crna-gora.jpg" alt="Играчи и тренери на Локомотива на припреми во Бијела, Црна Гора" loading="lazy"><figcaption>Припреми во Бијела, Црна Гора.</figcaption></figure>
+<figure><img src="images/podgorica-buducnost.jpg" alt="Заедничка фотографија по тренинг со Будучност во Подгорица" loading="lazy"><figcaption>Заеднички тренинг со Будучност во Подгорица, Црна Гора.</figcaption></figure>
+<figure><img src="images/turnir-13-noemvri.jpg" alt="Екипата на Локомотива со тренерите на турнирот „13 Ноември“ во Скопје" loading="lazy"><figcaption>Традиционален турнир „13 Ноември“, Скопје: учество со Наис, Железничар и Вардар.</figcaption></figure>
+<figure><img src="images/kadeti-sampioni.jpg" alt="Играчи на Локомотива со медали, дипломи и пехари" loading="lazy"><figcaption>Шампиони кај кадетите и 2. место кај пионерите.</figcaption></figure>
+<figure><img src="images/bor-srbija.jpg" alt="Екипата на Локомотива наредена покрај отворен базен во Бор" loading="lazy"><figcaption>Бор, Србија.</figcaption></figure>
+<figure><img src="images/nis-2025.jpg" alt="Екипата на Локомотива седната на скалила на базен во Ниш" loading="lazy"><figcaption>Ниш, Србија, 8 март 2025.</figcaption></figure>
+</div>
+</section>
+
+<section id="rezultati">
+<h2>Резултати</h2>
+<div class="scroll"><table>
+<tr><th>Година</th><th>Натпревар</th><th>Резултат</th></tr>
+<tr><td>2025</td><td>Вардар – Локомотива</td><td>10:8</td></tr>
+<tr><td>28.11.2024</td><td>Локомотива – Младост (генерација 2011 и помлади)</td><td>12:3</td></tr>
+<tr><td>2024</td><td>Локомотива – Пожаревац</td><td>14:11</td></tr>
+</table></div>
+</section>
+
+<section id="uspesi">
+<h2>Каде сме биле и што сме освоиле</h2>
+<div id="filter"><button aria-pressed="true" data-f="">Сè</button><button aria-pressed="false" data-f="medal">Трофеи и медали</button></div>
+<div class="time">
+<article class="box" data-k=""><h3>Бор, Србија</h3><p>Настап на Локомотива во Бор.</p></article>
+<article class="box" data-k="medal"><span class="medal">🏆🥈</span><h3>Шампиони кај кадетите и 2. место кај пионерите</h3><p>Медали, дипломи и пехари за двете категории.</p></article>
+<article class="box" data-k=""><h3>Традиционален турнир „13 Ноември“ · Скопје</h3><p>Учесници: Наис (Ниш), Железничар (Лајковац), Вардар и Локомотива од Скопје.</p></article>
+<article class="box" data-k=""><h3>Припреми · Бијела и Подгорица, Црна Гора</h3><p>Припреми во Бијела и заеднички тренинг со Будучност во Подгорица.</p></article>
+<article class="box" data-k=""><h3>Цедевита куп · Корчула, Хрватска</h3><p>Настап на екипата до 12 години.</p></article>
+<article class="box" data-k="medal"><span class="medal">🥉🥈</span><h3>2026 · Бела Црква, Србија</h3><p>Регионална развојна лига, финални натпревари на најдобрите 4 екипи: 3. место кај децата родени 2011 и помлади и 2. место кај сениорите. Победник и во двете категории беше Железничар.</p></article>
+<article class="box" data-k=""><h3>28.06.2026 · Финале U18</h3><p>Летно државно првенство: Вардар – Локомотива.</p><p><a href="https://drive.google.com/drive/folders/1OVdvNMRf8uIVyg5tRRnEiOSlYzA7w0gO" target="_blank" rel="noopener">📷 Фотографии од финалето →</a></p></article>
+<article class="box" data-k="medal"><span class="medal">🥈</span><h3>2025 · Куманово</h3><p>Летно државно првенство, пионери (родени 2011 и помлади). Второ место, финале против Вардар 8:10.</p></article>
+<article class="box" data-k=""><h3>08.03.2025 · Ниш, Србија</h3><p>Настап на Локомотива во Ниш.</p></article>
+<article class="box" data-k="medal"><span class="medal">🏆</span><h3>2024 · Пожаревац, Србија</h3><p>Меморијален турнир „Bane Boss“. Прво место, победа во финалето со 14:11.</p></article>
+<article class="box" data-k=""><h3>2024 · Скопје</h3><p>Домаќини на 37-от турнир „13 Ноември“ за пионери.</p></article>
+<article class="box" data-k=""><h3>2023 · Домаќини</h3><p>Меѓународен турнир за купот „Локомотив Скопје 2023“.</p></article>
+<article class="box" data-k="medal"><span class="medal">🥇</span><h3>Околу 2014 · Скопје</h3><p>Меѓународен турнир: три победи од три натпревари.</p></article>
+</div>
+</section>
+
+<section id="zimsko">
+<h2>Зимско државно првенство</h2>
+<p>Информациите за зимското државно првенство ќе бидат додадени наскоро.</p>
+</section>
+
+<section id="kontakt">
+<h2>Контакт</h2>
+<div class="grid">
+<div class="box"><h3>Телефон</h3><p><a href="tel:+38975286067">075 286 067</a></p></div>
+<div class="box"><h3>Базен</h3><p>Олимписки базен, понеделник – сабота, 20:00 – 21:00</p></div>
+</div>
+</section>
+<footer>ПВК Локомотива Скопје</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
